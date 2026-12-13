@@ -1,0 +1,6 @@
+﻿tmp/
+*.bak*
+selfwake.json
+selfwake.state.json
+selfwake.log
+node_modules/

@@ -1,0 +1,10 @@
+﻿# 只留引导项；运行配置在 <dataDir>/selfwake.json，面板改，即时生效。
+# sessionId / dataDir 由使用者填自己的：sessionId 是 DSH 会话 id，dataDir 是插件放状态文件的目录。
+- insert:
+    - id: selfwake
+      name: dsh-selfwake
+      config:
+        sessionId: ''
+        dataDir: ''
+        defaultIntervalMinutes: 120
+        maxPerDay: 6

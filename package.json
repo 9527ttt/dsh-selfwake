@@ -1,0 +1,27 @@
+﻿{
+  "name": "dsh-selfwake",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "给 DSH 会话装一套闹钟：到点叫醒、醒来自己排下一跳；由时间段、峰谷与频率闸门决定能不能醒。",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "self-wake", "scheduler", "agent"],
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-plugins",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}
